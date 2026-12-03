@@ -1,0 +1,7 @@
+.venv/
+.DS_Store
+.claude/
+dist/
+*.zip
+*.md
+assets/event-q2-original.jpg
